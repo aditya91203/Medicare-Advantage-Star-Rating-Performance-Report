@@ -123,11 +123,3 @@ measure_stars_clean   ←→  cut_points_clean           (Measure_Code)
 - Plans just below the 4.0 threshold represent the highest-value improvement targets for quality consulting engagements
 
 ---
-
-## Portfolio Context
-
-This project is part of a 3-project Tableau portfolio targeting Optum, covering:
-
-- **Project 3** — Provider Network Performance Scorecard
-- **Project 7** — Chronic Disease Population Health Dashboard
-- **Project 8** — Medicare Advantage Star Ratings Performance Report *(this project)*
